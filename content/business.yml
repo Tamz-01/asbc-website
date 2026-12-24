@@ -27,13 +27,13 @@ whatsapp: "8562056244265"
 # Email (business address)
 email: "info@asbc.la"
 
-facebook: "https://www.facebook.com/KJenniee"
+facebook: "https://www.facebook.com/asbc.la"
 mapsLink: "https://maps.app.goo.gl/UFbBozZpU7YN2q9k8"
 
 # Opening hours, shown on the Contact page (one line per language is in lo.yml / en.yml / zh.yml)
 # These are for Google (structured data). Format: Mo-Fr 08:00-17:00
 # Leave as [HOURS] until you know them — Google data is skipped while it is a placeholder.
-hoursMachine: "[HOURS]"
+hoursMachine: "Mo-Fr 08:30-17:30"
 
 address:
   streetEn: "Ban Phonpapao, Sisattanak District"
