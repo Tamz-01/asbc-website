@@ -16,6 +16,8 @@ nav:
   menu: "ເມນູ"
 
 common:
+  # Company slogan, shown on the home page and in the footer
+  slogan: "ຮູ້ໃຫ້ຊັດ, ແລ້ວຈັດການ"
   whatsappCta: "ລົມກັບເຮົາທາງ WhatsApp"
   whatsappFloat: "WhatsApp"
   callUs: "ໂທຫາເຮົາ"
@@ -198,7 +200,7 @@ contact:
   addressLabel: "ທີ່ຢູ່"
   address: "ບ້ານໂພນປ່າເປົ້າ, ເມືອງສີສັດຕະນາກ, ນະຄອນຫຼວງວຽງຈັນ, ສປປ ລາວ"
   hoursLabel: "ເວລາເປີດ"
-  hours: "[HOURS]"
+  hours: "ວັນຈັນ ຫາ ວັນສຸກ, 8:30–17:30"
   mapLink: "ເປີດໃນ Google Maps"
   facebookLabel: "Facebook"
   formTitle: "ສົ່ງຂໍ້ຄວາມຫາພວກເຮົາ"
