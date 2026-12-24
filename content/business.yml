@@ -14,12 +14,10 @@ siteUrl: "https://asbc.la"
 testSite: true
 
 # Company name — shown in the footer, header (on wide screens) and Google data.
-# PENDING CHANGE: when the change from "Sole Co., Ltd" to "Co., Ltd" is approved, edit these two lines:
-#   nameEn: "Accounting Service and Business Consultancy Co., Ltd"
-#   nameLo: "ບໍລິສັດ ບໍລິການບັນຊີ ແລະ ທີ່ປຶກສາກ່ຽວກັບທຸລະກິດ ຈຳກັດ"
-nameEn: "Accounting Service and Business Consultancy Sole Co., Ltd"
+# As on the enterprise registration certificate (Co., Ltd since October 2026).
+nameEn: "Accounting Services and Business Consultancy Co., Ltd"
 nameShort: "ASBC"
-nameLo: "ບໍລິສັດ ບໍລິການບັນຊີ ແລະ ທີ່ປຶກສາກ່ຽວກັບທຸລະກິດ ຈຳກັດຜູ້ດຽວ"
+nameLo: "ບໍລິສັດ ບໍລິການບັນຊີ ແລະ ທີ່ປຶກສາກ່ຽວກັບທຸລະກິດ ຈຳກັດ"
 founded: "2009"
 
 # Phone / WhatsApp (business number)
@@ -50,7 +48,7 @@ licence:
   firmNo: "89"
   notice: "2906/2026"
   noticeDate: "2026-07-29"
-  licenceNo: "[LICENCE NO.]"
+  licenceNo: "215/MOF"
   # Put the scanned notice in public/images/ and write its file name here,
   # e.g. "licence-notice.jpg". Leave empty to show a placeholder box.
   scanImage: ""
