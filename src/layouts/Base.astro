@@ -133,6 +133,7 @@ if (!isPlaceholder(business.facebook)) jsonLd.sameAs = [business.facebook];
           <div>
             <h2>{business.nameEn}</h2>
             <p lang="lo" style="margin-bottom:6px">{business.nameLo}</p>
+            {tx.common.slogan && <p class="footer-slogan">{tx.common.slogan}</p>}
             <p style="margin-bottom:0">{tx.footer.tagline}</p>
             <p class="footer-licence">{tx.common.licenceLine}</p>
           </div>
