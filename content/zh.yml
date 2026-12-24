@@ -18,6 +18,8 @@ nav:
   menu: "菜单"
 
 common:
+  # Company slogan, shown on the home page and in the footer
+  slogan: "掌握事实，从容行动。"
   whatsappCta: "通过 WhatsApp 咨询"
   whatsappFloat: "WhatsApp"
   callUs: "致电我们"
@@ -199,7 +201,7 @@ contact:
   addressLabel: "地址"
   address: "老挝万象市 Sisattanak 县 Phonpapao 村"
   hoursLabel: "营业时间"
-  hours: "[HOURS]"
+  hours: "周一至周五 8:30–17:30"
   mapLink: "在 Google 地图中打开"
   facebookLabel: "Facebook"
   formTitle: "给我们留言"
