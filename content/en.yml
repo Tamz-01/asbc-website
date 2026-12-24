@@ -16,6 +16,8 @@ nav:
   menu: "Menu"
 
 common:
+  # Company slogan, shown on the home page and in the footer
+  slogan: "Know the facts. Act with confidence."
   whatsappCta: "Chat on WhatsApp"
   whatsappFloat: "WhatsApp us"
   callUs: "Call us"
@@ -198,7 +200,7 @@ contact:
   addressLabel: "Address"
   address: "Ban Phonpapao, Sisattanak District, Vientiane Capital, Lao PDR"
   hoursLabel: "Opening hours"
-  hours: "[HOURS]"
+  hours: "Monday to Friday, 8:30–17:30"
   mapLink: "Open in Google Maps"
   facebookLabel: "Facebook"
   formTitle: "Send us a message"
