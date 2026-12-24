@@ -17,6 +17,7 @@ const highlightIcons = ['book', 'receipt', 'search', 'chart'];
     <div class="container">
       <span class="badge"><Icon name="shield" />{tx.common.licenceBadge}</span>
       <h1>{h.heroTitle}</h1>
+      {tx.common.slogan && <p class="slogan">{tx.common.slogan}</p>}
       <p class="hero-text">{h.heroText}</p>
       <p class="licence-line">{tx.common.licenceLine}</p>
       <div class="btn-row">
