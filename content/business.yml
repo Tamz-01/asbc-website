@@ -22,15 +22,15 @@ nameShort: "ASBC"
 nameLo: "ບໍລິສັດ ບໍລິການບັນຊີ ແລະ ທີ່ປຶກສາກ່ຽວກັບທຸລະກິດ ຈຳກັດຜູ້ດຽວ"
 founded: "2009"
 
-# Phone / WhatsApp — taken from the 2026 company profile. Please confirm.
-phoneDisplay: "+856 20 5922 6399"
+# Phone / WhatsApp (business number)
+phoneDisplay: "+856 20 56 244 265"
 # WhatsApp number: digits only, with country code, no + or spaces
-whatsapp: "8562059226399"
-# Email — taken from the 2026 company profile. Please confirm.
-email: "asbcthanh7@gmail.com"
+whatsapp: "8562056244265"
+# Email (business address)
+email: "info@asbc.la"
 
-facebook: "[FACEBOOK PAGE URL]"
-mapsLink: "[MAPS LINK]"
+facebook: "https://www.facebook.com/KJenniee"
+mapsLink: "https://maps.app.goo.gl/UFbBozZpU7YN2q9k8"
 
 # Opening hours, shown on the Contact page (one line per language is in lo.yml / en.yml / zh.yml)
 # These are for Google (structured data). Format: Mo-Fr 08:00-17:00
